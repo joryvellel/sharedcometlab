@@ -1,16 +1,6 @@
 #include <string>
 #include <vector>
 
-void center_digit() {
-    int n = 98765;
-    int digits = 0;
-    int temp = n;
-    while (temp > 0) { digits += 1; temp /= 10; }
-    for (int i = 1; i < digits / 2; ++i) n /= 10;
-    int center = n % 10;
-    (void)center;
-}
-
 void absolute_diff() {
     int a = 41, b = 90;
     int diff = (a > b) ? (a - b) : (b - a);
@@ -27,30 +17,18 @@ void greatest_divisor() {
     (void)a;
 }
 
-void count_vowels() {
-    std::string text = "prism bridge";
-    int vowels = 0;
-    for (std::size_t i = 0; i < text.size(); ++i) {
-        char ch = text[i];
-        if (ch == 'a' || ch == 'e' || ch == 'i' || ch == 'o' || ch == 'u') vowels += 1;
-    }
-    (void)vowels;
-}
-
 extern "C" int amber_meadow();
-extern "C" void noble_haven();
-extern "C" void calm_hollow();
-extern "C" void amber_cove();
-extern "C" void bright_delta();
+extern "C" void serene_grove();
+extern "C" void prime_cove();
+extern "C" void gentle_thicket();
+extern "C" void lucid_meadow();
 
 int main() {
-    center_digit();
     absolute_diff();
     greatest_divisor();
-    count_vowels();
-    noble_haven();
-    calm_hollow();
-    amber_cove();
-    bright_delta();
+    serene_grove();
+    prime_cove();
+    gentle_thicket();
+    lucid_meadow();
     return amber_meadow();
 }
